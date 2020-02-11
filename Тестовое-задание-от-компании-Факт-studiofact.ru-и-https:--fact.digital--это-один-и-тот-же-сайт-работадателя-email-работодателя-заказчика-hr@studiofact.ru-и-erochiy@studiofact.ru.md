@@ -1,5 +1,6 @@
 по поводу вакансии на этой странице https://magnitogorsk.hh.ru/vacancy/35255804?utm_medium=meta&utm_campaign=RU_organic_applicant_feed&utm_source=rabota.yandex&_openstat=rabota.yandex.ru;;9082440606738856209;organic
 
+
 получаем такое
 Тестовое задание от компании Факт studiofact.ru и https://fact.digital/ это один и тот же сайт работадателя
 Добрый день!
